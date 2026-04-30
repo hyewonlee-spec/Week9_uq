@@ -1,19 +1,19 @@
 # Pattern or Coincidence?
 
-A funny, compassionate, mobile-first decision tool for testing whether a “sign” is a real pattern or an emotionally amplified coincidence.
+A mobile-first iMessage-style chat tool for gently testing whether a “sign” is a real pattern, coincidence, or an emotionally amplified brain moment.
 
-## Features
+## What it does
 
-- Emergency Reality Check mode
-- Sign Scanner mode
-- Four filters:
+- Opens as a chat, not a form
+- Lets the user type a suspicious sign in plain language
+- Replies with compassionate/funny messages
+- Guides the user through four filters:
   - Frequency illusion
   - Confirmation bias
   - Apophenia
   - Emotional priming
-- Coincidence-risk scoring out of 8
-- Do Not Text Mode for risky contact/social stalking impulses
-- Mobile-first styling
+- Gives a result and recommended action
+- Includes Emergency Reality Check mode for texting, social checking, big decisions, or spiralling
 
 ## Run locally
 
@@ -28,7 +28,4 @@ npm run dev
 npm run build
 ```
 
-## Deploy on Vercel
-
-Upload this folder to GitHub, then import the repository into Vercel.
-Vercel should detect Vite automatically.
+Deploy the folder to Vercel as a Vite React project.
